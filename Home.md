@@ -14,7 +14,7 @@ Manipulate standard output.
  - **proxy**, connect to both stdin/stdout and forward requests/responses.
 
 # Figure
-
+![clips](https://user-images.githubusercontent.com/7890055/64362734-19175080-d020-11e9-83fd-12cbe92f2dc8.png)
 
 # Usage
 
